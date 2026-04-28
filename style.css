@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;}
+body {
+    background: #f4f6f8; color: #333;line-height: 1.6;direction: rtl;text-align: right;}
+.إطارالمحتوى {
+    width: 85%;
+    margin: auto;}
+.الرئيسي {
+    background: #fff; padding: 15px 0;box-shadow: 0 2px 10px rgba(0,0,0,.1);position: sticky;top: 0; z-index: 1000;}
+.الرئيسي .إطارالمحتوى,nav,.قائمةالتنقل,.روابط-التواصل { display: flex; align-items: center; gap: 20px;}
+.الرئيسي .إطارالمحتوى {
+    justify-content: space-between;}
+.الشعار { font-size: 24px; font-weight: bold; color: #2c3e50; text-decoration: none;}
+.الشعار span,.قائمةالتنقل li a:hover,.قائمةالتنقل li a.رابط-نشط,.فئة-السعر,.وسام {
+    color: #e67e22;}
+.قائمةالتنقل {
+    list-style: none;}
+.قائمةالتنقل li a {text-decoration: none;color: #333;font-weight: 600; transition: .3s;}
+.قسم-البانر,.عنوان-الصفحة { background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1548199973-03cce0bbc87b') center/cover;
+    color: #fff;
+    text-align: center;}
+.قسم-البانر {
+    height: 75vh;display: flex;align-items: center;justify-content: center;}
+.قسم-البانر h1 { font-size: 48px; }
+.قسم-البانر p { font-size: 20px; margin: 20px 0; }
+.عنوان-الصفحة {
+    padding: 80px 20px;}
+.زر-رئيسي {
+    padding: 12px 30px;border-radius: 50px;text-decoration: none;display: inline-block;background: #e67e22;color: #fff;transition: .3s;font-weight: bold; border: none;}
+.زر-رئيسي:hover {
+    background: #d35400;}
+.شبكة-العرض,.شبكة-التسعير {
+    display: grid;
+    gap: 25px;}
+.شبكة-العرض {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    padding: 40px 0;}
+.شبكة-التسعير {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin-top: 40px;}
+.بطاقة-ميزة,.بطاقة-خدمة,.بطاقة-سعر {
+    background: #fff;text-align: center;border-radius: 15px;transition: .3s;}
+.بطاقة-ميزة,.بطاقة-خدمة {padding: 20px;box-shadow: 0 4px 10px rgba(0,0,0,.05);}
+.بطاقة-سعر {padding: 30px; box-shadow: 0 10px 25px rgba(0,0,0,.08); position: relative;}
+.بطاقة-ميزة:hover,.بطاقة-خدمة:hover,.بطاقة-سعر:hover {transform: translateY(-10px);}
+.إطار-الصورة img { width: 100%;height: 180px;object-fit: cover;border-radius: 8px;margin-bottom: 15px;}
+.وسام {position: absolute;top: -12px;left: 50%;transform: translateX(-50%); background: #e67e22;color: #fff;padding: 5px 15px;border-radius: 20px;font-size: 14px;}
+.شبكة-التفاصيل {display: flex;align-items: center;gap: 50px;padding: 60px 0;}
+.نص-من-نحن,.فيديو-تعريفي {flex: 1;}
+.الفيديو video {width: 100%;border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,.1);}
+.قائمة-المزايا { list-style: none;margin: 20px 0;}
+.قائمة-المزايا li {padding: 8px 0;border-bottom: 1px solid #eee;}
+.قائمة-المزايا li i {
+    color: #e67e22;
+    margin-left: 10px;}
+.مجموعة-حقول {
+    margin-bottom: 25px;}
+.مجموعة-حقول label {display: block; margin-bottom: 10px; font-weight: 700; color: #34495e; font-size: 15px;}
+.مجموعة-حقول input[type="text"],
+.مجموعة-حقول input[type="email"],
+.مجموعة-حقول textarea {width: 100%;padding: 14px 18px;border: 2px solid #edf2f7;border-radius: 12px;background: #f8fafc;font-size: 16px;transition: all 0.3s ease;outline: none;}
+.مجموعة-حقول input:focus,
+.مجموعة-حقول textarea:focus { border-color: #e67e22; background: #fff; box-shadow: 0 0 0 4px rgba(230, 126, 34, 0.1);}
+.السعر {display: block;font-weight: bold;color: #16044c;margin-top: 10px;}
+.التذييل-الرئيسي {
+    background: #2c3e50;color: #fff;text-align: center;padding: 40px 0;}
+.روابط-التواصل {
+    justify-content: center;
+    margin-top: 15px;}
+.روابط-التواصل a {
+    width: 45px;height: 45px;display: flex;justify-content: center;align-items: center;background: #fff;border: 2px solid #e67e22;border-radius: 50%;color: #e67e22;transition: .3s;}
+.روابط-التواصل a:hover {background: #e67e22;color: #fff;transform: scale(1.1);}
+.أدوات-الوصول button {
+    width: 40px;height: 40px; border-radius: 6px;border: 1px solid #ddd; background: #fff; cursor: pointer;}
+.أدوات-الوصول button:hover {
+    background: #e67e22;
+    color: #fff;}
+.أيقونةالهاتف {display: none;font-size: 28px;cursor: pointer;}
+@media (max-width: 768px) {
+    .إطارالمحتوى {
+        width: 92%;}
+    .شبكة-التفاصيل {
+        flex-direction: column;
+        text-align: center;}
+    .قائمةالتنقل {
+        display: none;position: absolute; top: 70px;right: 0;background: #fff;width: 100%; flex-direction: column;padding: 20px; box-shadow: 0 5px 10px rgba(0,0,0,0.1);}
+    .قائمةالتنقل.نشطة {
+        display: flex;}
+    .أيقونةالهاتف {
+        display: block;}
+    .قسم-البانر h1 {
+        font-size: 32px;}} 
+.معلومات-الحزمة-المخصصة {
+    text-align: center; 
+    padding: 60px 20px; }
+.أزرار-الإجراء {
+    display: flex;justify-content: center; margin-top: 30px;}
+.زر-رئيسي {
+    display: inline-block;padding: 15px 40px;background-color: #d4a373; color: #fff;text-decoration: none;border-radius: 50px; font-weight: bold; transition: transform 0.3s ease;}
+.زر-رئيسي:hover {
+    transform: scale(1.05); }
+.شبكة-التسعير {display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; margin-bottom: 50px; padding: 20px;}
+.بطاقة-سعر { flex: 1; min-width: 300px; max-width: 350px; margin-bottom: 20px;  box-shadow: 0 10px 30px rgba(0,0,0,0.05); padding: 30px; border-radius: 15px;}
+.معلومات-الحزمة-المخصصة p {line-height: 1.8; color: #555;max-width: 800px;margin: 10px auto;}
+.النموذج { background: #ffffff; max-width: 700px; margin: 60px auto; padding: 50px; border-radius: 20px; box-shadow: 0 15px 35px rgba(0,0,0,0.08); border: 1px solid #f0f0f0;}
+.النموذج h2 { color: #2c3e50; font-size: 28px; margin-bottom: 10px; text-align: center;}
+.وصف-فرعي {text-align: center;color: #7f8c8d;margin-bottom: 40px;font-size: 16px;}
+.مجموعة-اختيار-دائري, 
+.مجموعة-اختيار-متعدد {display: flex;gap: 20px;background: #f8fafc;padding: 15px;border-radius: 12px;border: 1px dashed #cbd5e0;}
+.مجموعة-اختيار-دائري label, 
+.مجموعة-اختيار-متعدد label {font-weight: 400;cursor: pointer; display: flex; align-items: center; gap: 8px; margin-bottom: 0;}
+.النموذج .زر-رئيسي {width: 100%;padding: 16px;font-size: 18px;margin-top: 20px;cursor: pointer;box-shadow: 0 4px 15px rgba(230, 126, 34, 0.3);}
+@media (max-width: 480px) {
+    .النموذج {
+        padding: 25px;
+        margin: 30px 15px;}
+    .مجموعة-اختيار-دائري, 
+    .مجموعة-اختيار-متعدد {
+        flex-direction: column;
+        gap: 10px;}}
